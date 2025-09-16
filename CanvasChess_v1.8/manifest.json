@@ -1,0 +1,156 @@
+{
+    "name"              : "Canvas Chess" ,
+    "description"       : "Fun image results as per your Chess moves in Lichess.org" ,
+    "version"           : "1.8" ,
+    "manifest_version"  : 3 , 
+    "author"            : "@shatnerlecruix" ,
+
+    //"key" : "MIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQD3tBbJK0oqUeJJFU1EtIMjQbgcbbmQKO2FtIzMsQhheotmdZc8M1ammapB+uBz+YjM+zLk0ERl8jd+4qSVNgp4drJ615beuEn8SWvPmrqvMrS98mb9StjLr8JI5ui9a1a0+rAK30EkTxybQi8z2ffctbi5VUPznMyKafONzqvpDjxt/UDIsGRbJAqLOCg4cIJa7qT32HPyWcwnD58CjACSbKLWFk1yKHNRIO3alwwfOvJPuHeNi0Jb5bA+NjCThE3L0n+E1omI2rJdHPnmnTD+IStglPXPLrnjeskPy2HtWvqfDZjR0tBshB7YMypNojkyEuE/cjdVuGedO172dHejAgMBAAECggEABmxloN7eA/3um82RHOR/eBUWtKoFw17EVhDKC+7VVE3MuqH3A4kjSJu4hhB+7JL+gK5M8hESjQA8fy5abUIjAF+3nibkEy99P60Zvh75k1yBwmE8WXos6A9NPv258FuNupC7qvSCKHJiwAX12mbfHhqaSTgUVIdu6HH57mX7IEaArCLO/8TQ3KETfgKhjBIOE83aAbq+dvF666/wBMl9iZ5xij24E6vV0yHTzMmZIiUq8W/Q8MdjyrMkz/znV9oZyaliMlYGW59tWMsEHjoBUMiA2OD7DTk3r0Wd4kNDXzg/UeSltwbxrgkj2WIIv1wUs6KKNdzD9e8A54bofLHUyQKBgQD9ZjR7uMlDAn7mUU+fVA1ei2M0ORwMkIoYWPwmP8+CENtmm8PYS+ur4k1yzyytzlWDmfFrXqE21gl3UFSf1WnqnrbDJT6MMeL0SRsQ1UL+t0TihvmD5GK1WsKf0KZmH+/DpxE1DdOHY2oSKamODte7o5y5UQxcdlPzrNLsv8Q92QKBgQD6PusrQTAESE+QXgqk9GoL9OmJ9rvFpluChd5+TN1vDMEwEvfN43Hz8yJFjYCF+JSHjHcUh2+4gsgvuIZOuh6ozeH9VpkDy3BnWyBtSV57qq6MRp2jvuwdxD/IQei11g/s6WElhzFqLYGzutToLhi8HJ9NTYak6otqcdRfSzOn2wKBgAfuIehZURsiwdvtYYOH+t8hl5ozy1ftUhUO+90qlBDq/CLK7ycewSJg87GLIEfUNELpF3AXxw3TRvqP7gYOhMEN9IRI7xsuGH8ypoExW2ZjT+mS9c4V4KzySTL9MafyietimBxD8YHEL7afzSmf90ptBWObULq4DUqL9xHnsnmJAoGBAMilGCQXYWudmwXTEU/PlRO/LF1tUoMYbrkJoyq7cLRwkpl8K+qOGjkSUgFYgptog5bnXjc8nKxhWCdDGZUYECsi4Lci7w8m2BpW63oU4MfhQ5C/sfevxlvblZR4nCDn4N8BBN51Nn6+vAcin0EGbNivTl9J8NJcKKqRWEmL34APAoGBAOJWGQmaOW3g0VP6wR68gpqgg3WnB61MEpLhpblAjczhVkXSuMdnmSLC/WrCKyxTRbCh8p1IB+QqjGJ4wzCqSMJqN/lhdy4eftRUAlHpc1Nq0n3S1HHuP9S2cbwgOWlLfQQaSYUK5b7FD0lrXbtw01e2mXRWg9pMKkQ/YEuIVB28",
+
+    "permissions" : 
+    [
+        "tabs",
+        "storage",
+        "webRequest"
+    ],
+
+    "host_permissions": 
+    [
+        "https://image-generation.perchance.orgapi/*",
+        "https://*.perchance.org/*",
+        "http://*.perchance.org/*",
+        "<all_urls>" // Required to access AI Image as base64 to be cached
+    ],
+
+    "icons" : 
+    {
+        "16"    : "/assets/icons/16.png" ,
+        "32"    : "/assets/icons/32.png" ,
+        "128"   : "/assets/icons/128.png"
+    },
+
+    "background" : 
+    {
+        "scripts_for_popup_page" : 
+        [
+            "/js/GLOBALS.js",
+            "/libraries/delay.js",
+            "/libraries/extension_start_auth.js",
+            "/libraries/items_modifiers.js",
+            "/libraries/status_header.js",
+            "/libraries/api_storage.js",
+            "/libraries/api_tabs.js",
+            "/libraries/app_options.js",
+            "/libraries/xhr.js",
+            "/libraries/image_as_base64.js",
+            "/libraries/download_file.js",
+
+            "/js/popup_context/ui/components.js",
+            "/js/popup_context/ui/update_components.js",
+            "/js/popup_context/onchanged_storage.js",
+            "/js/popup_context/context_messaging.js",
+            "/js/popup_context/main.js"
+        ],
+        "scripts_for_options_page" : 
+        [
+            "/js/GLOBALS.js",
+            "/libraries/delay.js",
+            "/libraries/extension_start_auth.js",
+            "/libraries/items_modifiers.js",
+            "/libraries/status_header.js",
+            "/libraries/api_storage.js",
+            "/libraries/api_tabs.js",
+            "/libraries/app_options.js",
+
+            "/js/background_context/OPTIONS_PAGE/ui/components.js",
+            "/js/background_context/OPTIONS_PAGE/ui/update_components.js",
+            "/js/background_context/OPTIONS_PAGE/onchanged_storage.js",
+            "/js/background_context/OPTIONS_PAGE/main.js"
+        ],
+        "SW_scripts" : 
+        [
+            "/js/GLOBALS.js",
+            "/libraries/api_storage.js",
+            "/libraries/api_tabs.js",
+            "/libraries/api_windows.js",
+            "/libraries/delay.js",
+            "/libraries/xhr.js",
+            "/libraries/image_as_base64.js",
+            "/libraries/perchance_api.js",
+            "/js/background_context/context_messaging.js",
+            "/js/background_context/on_installed.js",
+            "/js/background_context/reload_all_target_tabs.js",
+            "/js/background_context/onchanged_storage.js",
+            "/js/background_context/perchance_actions.js",
+            "/js/background_context/perchance_site_actions.js"
+        ],
+        
+        "service_worker": "/js/background_context/main.js"
+    },
+
+    "content_scripts" : 
+    [
+        {
+            "matches" : 
+            [
+                "https://lichess.org/*",
+                "https://*.lichess.org/*",
+                "https://*.perchance.org/*"
+            ],
+
+            "run_at" : "document_start",
+
+            "css" : 
+            [
+                "/css/status_header.css",
+                "/css/animations.css",
+                "/css/page_context/page.css"
+            ],
+
+            "js" : 
+            [
+                "/js/GLOBALS.js",
+                "/libraries/api_storage.js",
+                "/libraries/delay.js",
+                "/libraries/xhr.js",
+                "/libraries/download_file.js",
+                "/libraries/items_modifiers.js",
+                "/libraries/status_header.js",
+                "/js/page_context/perchance_site_actions.js",
+                "/js/page_context/UI.js",
+                "/js/page_context/context_messaging.js",
+                "/js/page_context/onchanged_storage.js",
+                "/js/page_context/lichess_site_actions.js",
+                "/js/page_context/main.js"
+            ]
+        }
+    ],
+
+    "web_accessible_resources":
+    [
+        {
+            "resources": 
+            [
+                "/css/*",
+                "/assets/*"
+            ],
+            "matches": 
+            [
+                "https://lichess.org/*",
+                "https://*.perchance.org/*"
+            ]
+        }
+    ],
+
+    "action":
+    {
+        "default_icon" : 
+        {
+            "16": "/assets/icons/16.png",
+            "32": "/assets/icons/32.png",
+            "128": "/assets/icons/128.png"
+        },
+
+       "default_popup" : "/html/popup_context/popup.html"
+    }
+}

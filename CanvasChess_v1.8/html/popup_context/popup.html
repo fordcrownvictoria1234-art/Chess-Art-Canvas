@@ -1,0 +1,131 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" type="text/css" href="/css/animations.css">
+        <link rel="stylesheet" type="text/css" href="/css/status_header.css">
+        <link rel="stylesheet" type="text/css" href="/css/popup_context/popup.css">
+        <title class="app_name_brand"></title>
+    </head>
+    <body>
+        <splash-screen class="fade-in" id="welcome-screen">
+            <div>
+                <logo class="fade-in app_logo_icon"></logo>
+                <extension-name class="app_name_brand"></extension-name>
+                <actions>
+                    <vertical-slide-list id="welcome_screen_actions">
+                        <div></div>
+                    </vertical-slide-list>
+                </actions>
+            </div>
+        </splash-screen>
+        <app-menu class="fade-in">
+            <settings-popup class="fade-in">
+                <div>
+                    <quit listener_target="true" listener_id="close_settings_popup" class=""></quit>
+                    <header>
+                        <div>
+                            <e-title> Settings </e-title>
+                        </div>
+                    </header>
+                    <content></content>
+                </div>
+            </settings-popup>
+            <a-header>
+                <div id="wrapper">
+                    <a-branding>
+                        <div>
+                            <a-logo class="app_logo_icon"></a-logo>
+                            <a-logotype class="app_name_brand"></a-logotype>
+                        </div>
+                    </a-branding>
+                    <div>
+                        <a-stats-info>
+                            <div>
+                                <a-stats-info></a-stats-info>
+                            </div>
+                        </a-stats-info>
+                    </div>
+                    <div>
+                        <div id="extension_state_toggle">
+                            <label class="switch">
+                            <input id="option_value" type="checkbox" listener_id="extension_state">
+                            <span class="slider round"></span>
+                            </label>
+                        </div>
+                        <a-states-info>
+                            <div></div>
+                        </a-states-info>
+                        <a-options-icon title="Settings" listener_target="true" listener_id="open_settings_popup">
+                            <div>
+                                <button></button>
+                            </div>
+                        </a-options-icon>
+                    </div>
+                </div>
+            </a-header>
+            <a-content>
+                <div>
+                    <div id="main_actions">
+                        <div></div>
+                    </div>
+
+                    <div id="main_menu">
+                        <div>
+                            <div id="perchance_website_notice">
+                                <div>
+                                    <img id="perchance_logo" src="/assets/icons/perchance_logo.svg">
+                                    <text> This Chrome Extension is possible thanks to the <a href="https://perchance.org/ai-pixel-art-generator" target="_blank">Perchance.com</a> AI image generation API, please visit and support it. <img id="hugh_icon" src="/assets/icons/hugh_icon.svg"></text>
+                                </div>
+                            </div>
+
+                            <div id="prompt_input">
+                                <div>
+                                    <textarea listener_id="ai_image_prompt_input" placeholder="What image you want to generate during yur Chess movements in Lichess.org ?"></textarea>
+                                </div>
+                            </div>
+
+                            <div title="Test Prompt" listener_id="test_ai_image_prompt" id="test_prompt">
+                                <div>
+                                    <img src="/assets/icons/test_icon.svg">
+                                </div>
+                            </div>
+
+                            <div listener_id="perchance_user_token_verification" id="perchance_user_token_verification">
+                                <div>
+                                    <button> Verify user token </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a-content>
+            <a-footer>
+                <text> 2024 </text>
+            </a-footer>
+        </app-menu>
+        <div id="ai_image_result" class="fade-in">
+            <div>
+                <div id="ai_image_result_displayer">
+                    <img src="">
+                </div>
+
+                <div id="ai_image_result_options">
+                    <div>
+                        <div title="download AI image" listener_id="download_ai_image_result" id="download_ai_image_result">
+                            <div>
+                                <img src="/assets/icons/download_icon.svg">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div title="Close image display" listener_id="close_ai_image_result_displayer" id="close_ai_image_result_displayer">
+                    <div>
+                        <img src="/assets/icons/quit_icon.png">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script type="text/javascript" src="/js/popup_context/main.js"></script>
+    </body>
+</html>

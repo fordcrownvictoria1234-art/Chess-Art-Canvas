@@ -1,0 +1,420 @@
+/* CSS for elements with IDs */
+#perchance_site_token_verification_ui {
+    /* Add any common styles for the container here */
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background: black;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    align-items: center;
+    justify-content: center;
+    z-index: 999999999999999999999;
+}
+
+#loading_sprite {
+    /* Add styles for the loading sprite here */
+    display: flex;
+    width: 35%;
+}
+
+#section_title_main {
+    /* Add styles for the main section title here */
+}
+
+#section_title_sec {
+    /* Add styles for the secondary section title here */
+    display: flex;
+    width: 85%;
+    align-items: center;
+    justify-content: center;
+}
+
+#section_title_sec > div text {
+    /* Add styles for the secondary section title here */
+    color: #d8d8d8;
+    font-family: roboto regular;
+    font-size: 43vh;
+    line-height: 1.5;
+}
+
+/* CSS for elements without explicit IDs or classes */
+#perchance_site_token_verification_ui > div {
+    /* Add common styles for all divs within the container here */
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+#perchance_site_token_verification_ui div > img {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+#perchance_site_token_verification_ui > div > div > div {
+    /* Add styles for the nested divs within the main and secondary section titles here */
+    text-align: center;
+}
+
+#section_title_main div > text {
+    /* Add styles for the text elements within the section titles here */
+    color: white;
+    font-family: roboto bold;
+    font-size: 97vh;
+}
+
+#section_title_sec > div a {
+    /* Add styles for the link within the secondary section title here */
+    color: white;
+}
+
+[id="embeed_popup_container"] {
+    display: none;
+    width: 100%;
+    height: 456px;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 2px dashed white;
+    border-radius: 7px;
+    margin-top: 13px;
+}
+
+[id="embeed_popup_container"] > div {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background-color: #ffffff;
+    filter: drop-shadow(2px 4px 6px black);
+    margin-top: 10px;
+    overflow: hidden;
+    border: none;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] {
+    display: flex;
+    width: 100%;
+    height: 10%;
+    background-color: #000000;
+    align-items: center;
+    justify-content: center;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div {
+    display: flex;
+    width: 94%;
+    height: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="branding"] {
+    display: flex;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="branding"] > div {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="branding"] > div > div[id="extension_logo"] {
+    display: flex;
+    width: 40px;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="branding"] > div > div[id="extension_logo"] > div {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="branding"] > div > div[id="extension_logo"] > div > img {
+    display: flex;
+    width: 89%;
+    max-width: 36px;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="branding"] > div > div[id="extension_name"] {
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="branding"] > div > div[id="extension_name"] > div {
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="branding"] > div > div[id="extension_name"] > div > text {
+    font-family: roboto bold;
+    font-size: 18px;
+    color: white;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="popup_actions"] {
+    display: flex;
+    cursor: pointer;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="popup_actions"] > div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="popup_actions"] > div > div[id="quit_popup"] {
+    display: flex;
+    width: 19px;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="popup_actions"] > div > div[id="quit_popup"] > div {
+    width: 100%;
+    height: 100%;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_header"] > div > div[id="popup_actions"] > div > div[id="quit_popup"] > div > img {
+    display: flex;
+    width: 100%;
+    filter: brightness(9999);
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] {
+    display: flex;
+    width: 100%;
+    height: 90%;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+}
+
+[id="section_name"] {
+    display: flex;
+    width: 100%;
+    padding: 6px;
+}
+
+[id="section_name"] > div {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+[id="section_name"] > div > text {
+    display: flex;
+    font-family: roboto regular;
+    color: #747474;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div > div[id="generated_image_displayer"] {
+    display: flex;
+    position: relative;
+    min-height: 212px;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div > div[id="generated_image_displayer"] > div[id="generated_image_actions"] {
+    display: flex;
+    position: absolute;
+    width: max-content;
+    top: 0px;
+    right: 0px;
+    background-color: #ffffffb8;
+    border: 1px solid white;
+    z-index: 9999;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div > div[id="generated_image_displayer"] > div[id="generated_image_actions"] > div {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div > div[id="generated_image_displayer"] > div[id="generated_image_actions"] > div > div[id="download_generated_image"] {
+    display: flex;
+    width: 62%;
+    cursor: pointer;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div > div[id="generated_image_displayer"] > div[id="generated_image_actions"] > div > div[id="download_generated_image"] > img {
+    display: flex;
+    width: 100%;
+    filter: invert(1);
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div > div[id="generated_image_displayer"] > div[id="image_container"] {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    background-color: #f7f7f7;
+    flex-direction: column;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div > div[id="generated_image_displayer"] > div[id="image_container"] [id="puzzle_container"] {
+    display: none;
+    gap: 0px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    /* background-color: #ff0000; */
+    height: 100%;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div > div[id="generated_image_displayer"] > div[id="image_container"] > div {
+    display: flex;
+    width: 50%;
+    height: 100%;
+}
+
+[id="embeed_popup_container"] > div > div[id="embeed_popup"] > div > div[id="popup_content"] > div > div[id="generated_image_displayer"] > div[id="image_container"] > div > img {
+    display: flex;
+    width: 100%;
+}
+
+[id="buffering_images_splash_Screen"] {
+    background-color: #000000eb;
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    align-items: center;
+    justify-content: center;
+    top: 0px;
+    left: 0px;
+    backdrop-filter: blur(5px);
+    z-index: 999;
+}
+
+[id="buffering_images_splash_Screen"] > div {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+[id="buffering_images_splash_Screen"] > div > div[id="branding"] {
+    display: flex;
+    width: max-content;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+[id="buffering_images_splash_Screen"] > div > div[id="branding"] > div[id="extension_logo"] {
+    /* background-color: white; */
+    width: 52%;
+}
+
+[id="buffering_images_splash_Screen"] > div > div[id="branding"] > div[id="extension_logo"] > img {
+    display: flex;
+    width: 100%;
+}
+
+[id="buffering_images_splash_Screen"] > div > div[id="branding"] > div[id="extension_name"] {
+}
+
+[id="buffering_images_splash_Screen"] > div > div[id="branding"] > div[id="extension_name"] > text {
+    color: white;
+    font-family: roboto bold;
+    font-size: 5vw;
+}
+
+[id="buffering_images_splash_Screen"] > div > div[id="content"] {
+    display: flex;
+    margin: 53px;
+}
+
+[id="buffering_images_splash_Screen"] > div > div[id="content"] > div {
+}
+
+[id="buffering_images_splash_Screen"] > div > div[id="content"] > div > div[id="message"] {
+}
+
+[id="buffering_images_splash_Screen"] > div > div[id="content"] > div > div[id="message"] > text {
+    color: white;
+    font-family: roboto regular;
+    font-size: 16px;
+}
+
+[id="puzzle_actions"] {
+    display: flex;
+    width: 100%;
+    height: 90%;
+    align-items: center;
+    justify-content: center;
+    background-color: #2f2d29;
+}
+
+[id="puzzle_actions"] > div {
+    display: flex;
+    width: 100%;
+    height: 70%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+[id="puzzle_actions"] [id="shuffle_image"] {
+}
+
+[id="puzzle_actions"] [id="shuffle_image"] > div {
+}
+
+[id="puzzle_actions"] [id="shuffle_image"] > div > button,
+[id="puzzle_actions"] [id="get_new_image"] > div > button,
+[id="puzzle_actions"] [id="auto_solve_puzzle"] > div > button,
+[id="puzzle_actions"] [id="reveal_all_tiles"] > div > button {
+    font-family: roboto regular;
+    font-size: 18px;
+    padding: 7px;
+    border-radius: 11px;
+    cursor: pointer;
+    background-color: #c89b65;
+    border: none;
+    color: white;
+    width: 178px;
+}
+
+[id="puzzle_actions"] [id="get_new_image"] {
+}
+
+[id="puzzle_actions"] [id="get_new_image"] > div {
+}
+
+[id="puzzle_actions"] [id="auto_solve_puzzle"] {
+}
+
+[id="puzzle_actions"] [id="auto_solve_puzzle"] > div {
+}
